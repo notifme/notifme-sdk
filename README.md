@@ -498,6 +498,23 @@ new NotifmeSdk({
 
 </p></details>
 
+<details><summary>Faraz SMS</summary><p>
+
+```javascript
+new NotifmeSdk({
+  channels: {
+    sms: {
+      providers: [{
+        type: 'farazsms',
+        apiKey: 'xxxxx'
+      }]
+    }
+  }
+})
+```
+
+</p></details>
+
 <details><summary>Custom <i>(define your own)</i></summary><p>
 
 ```javascript

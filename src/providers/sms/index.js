@@ -3,6 +3,7 @@ import SmsLoggerProvider from '../logger'
 import Sms46elksProvider from './46elks'
 import SmsCallrProvider from './callr'
 import SmsClickatellProvider from './clickatell'
+import SmsFarazsmsProvider from './farazsms'
 import SmsInfobipProvider from './infobip'
 import SmsNexmoProvider from './nexmo'
 import SmsNotificationCatcherProvider from './notificationCatcher'
@@ -40,6 +41,9 @@ export default function factory ({ type, ...config }: Object): SmsProviderType {
 
     case 'clickatell':
       return new SmsClickatellProvider(config)
+
+    case 'farazsms':
+      return new SmsFarazsmsProvider(config)
 
     case 'infobip':
       return new SmsInfobipProvider(config)
