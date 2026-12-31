@@ -20,6 +20,9 @@ export type SmsProviderType = {
   type: 'clickatell',
   apiKey: string // One-way integration API key
 } | {
+  type: 'farazsms',
+  apiKey: string
+} | {
   type: 'infobip',
   username: string,
   password: string
